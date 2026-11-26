@@ -9,12 +9,11 @@
 <a id="poczatek"></a>
 
 <h2>Linki na górze strony</h2>
-<a href="sprawdzian_Sęk.html">SPRAWDZIAN</a><br>  
-<a href="Walidacja_Sęk.html">Walidacja strony HTML</a><br>
-<a href="poczta_Sęk.html">Link do poczty</a><br>
-<a href="plik_Sęk.html">Link do pliku</a><br>
-<a href="tabela_Sęk.html">Link tabeli</a><br>
-<a href="formularz_Sęk.html">Link do formularzu</a><br>
+<a href="Walidacja_S-k.html">Walidacja strony HTML</a><br>
+<a href="poczta_S-k.html">Link do poczty</a><br>
+<a href="plik_S-k.html">Link do pliku</a><br>
+<a href="tabela_S-k.html">Link tabeli</a><br>
+<a href="formularz_S-k.html">Link do formularzu</a><br>
 <a href="#srodek">Link do środka tekstu</a><br>
 <a href="#koniec">Link do końca tekstu</a><br>
 
@@ -109,10 +108,10 @@ Znaki: &quot; &amp; &lt; &gt; &iexcl; &cent; &pound; &curren;
 <a id="srodek"></a>
 
 <h2>Linki w środku strony</h2>
-<a href="poczta_Sęk.html">Link do poczty</a><br>
-<a href="plik_Sęk.html">Link do pliku</a><br>
-<a href="tabela_Sęk.html">Link do tabeli</a><br>
-<a href="formularz_Sęk.html">Link do formularzu</a><br>
+<a href="poczta_S-k.html">Link do poczty</a><br>
+<a href="plik_S-k.html">Link do pliku</a><br>
+<a href="tabela_S-k.html">Link do tabeli</a><br>
+<a href="formularz_S-k.html">Link do formularzu</a><br>
 <a href="#poczatek">Link początek tekstu</a><br>
 <a href="#koniec">Link do końca tekstu</a><br>
 
@@ -222,10 +221,10 @@ Znaki: &quot; &amp; &lt; &gt; &iexcl; &cent; &pound; &curren;
 <a id="koniec"></a>
 
 <h2>Linki na dole strony</h2>
-<a href="poczta_Sęk.html">Link do poczty</a><br>
-<a href="plik_Sęk.html">Link do pliku</a><br>
-<a href="tabela_Sęk.html">Link do tabeli</a><br>
-<a href="formularz_Sęk.html">Link do formularzu</a><br>
+<a href="poczta_S-k.html">Link do poczty</a><br>
+<a href="plik_S-k.html">Link do pliku</a><br>
+<a href="tabela_S-k.html">Link do tabeli</a><br>
+<a href="formularz_S-k.html">Link do formularzu</a><br>
 <a href="#poczatek">Link początek tekstu</a><br>
 <a href="#srodek">Link do środka tekstu</a><br>
 
